@@ -1,0 +1,13 @@
+# Generated TLS identity and captured peer certificates — never publish these.
+certs/
+
+# Bodies captured from /Upload.
+received/
+
+# One-off experiment scripts, compiled binaries and raw command output.
+scratch/
+
+# Editor / tooling local state.
+.DS_Store
+__pycache__/
+*.pyc
